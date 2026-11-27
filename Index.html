@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CMC NUMBER HUB | Global Business Numbers</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0c0d11;color:#f5f2eb;font-family:Arial,sans-serif}
+header{padding:20px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #292a30}
+.logo{font-weight:800;color:#d4af68;letter-spacing:1px}
+button{background:#d4af68;color:#111;border:0;padding:13px 20px;border-radius:8px;font-weight:bold;cursor:pointer}
+nav a{color:#bbb;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{padding:85px 7%;text-align:center;background:radial-gradient(ellipse at top,#292216,#0c0d11 65%)}
+h1{font-size:clamp(36px,7vw,65px);margin:15px auto;max-width:850px}
+.gold{color:#d4af68}
+p{color:#aaa;line-height:1.7}
+.hero p{max-width:600px;margin:20px auto 30px}
+section{padding:55px 7%}
+h2{text-align:center;font-size:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:30px}
+.card{background:#17191f;border:1px solid #303039;border-radius:14px;padding:24px}
+.card h3{color:#e0c38d}
+.card p{font-size:14px}
+.country{display:flex;justify-content:space-between;align-items:center}
+footer{text-align:center;padding:30px;border-top:1px solid #292a30;color:#888;font-size:13px}
+#notice{display:none;background:#25251f;border:1px solid #d4af68;padding:15px;border-radius:10px;margin:20px auto;max-width:500px}
+@media(max-width:600px){nav a{margin-left:8px;font-size:12px}.hero{padding:65px 6%}header{padding:16px 4%}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">CMC NUMBER HUB</div>
+<nav>
+<a href="#services">Services</a>
+<a href="#countries">Countries</a>
+</nav>
+</header>
+
+<main>
+<div class="hero">
+<p class="gold">GLOBAL BUSINESS COMMUNICATIONS</p>
+<h1>Your Business.<br><span class="gold">Your Global Number.</span></h1>
+<p>Manage authorized international business phone numbers and incoming SMS through one secure platform.</p>
+<button onclick="showNotice()">Explore Services</button>
+<div id="notice">Welcome to CMC NUMBER HUB. This is a demonstration website. Live number services are not yet connected.</div>
+</div>
+
+<section id="services">
+<h2>Our <span class="gold">Services</span></h2>
+<div class="grid">
+<div class="card"><h3>🌍 Global Numbers</h3><p>Explore supported international business number services.</p></div>
+<div class="card"><h3>✉️ Business SMS</h3><p>Manage authorized incoming business communications.</p></div>
+<div class="card"><h3>🔐 Secure Dashboard</h3><p>A planned secure space for managing your business services.</p></div>
+</div>
+</section>
+
+<section id="countries">
+<h2>Explore <span class="gold">Countries</span></h2>
+<div class="grid">
+<div class="card country"><span>🇺🇸 United States</span><span class="gold">Explore</span></div>
+<div class="card country"><span>🇬🇧 United Kingdom</span><span class="gold">Explore</span></div>
+<div class="card country"><span>🇨🇦 Canada</span><span class="gold">Explore</span></div>
+<div class="card country"><span>🇩🇪 Germany</span><span class="gold">Explore</span></div>
+<div class="card country"><span>🇫🇷 France</span><span class="gold">Explore</span></div>
+<div class="card country"><span>🇳🇬 Nigeria</span><span class="gold">Explore</span></div>
+</div>
+<p style="text-align:center">Country listings are examples, not confirmed number availability.</p>
+</section>
+</main>
+
+<footer>
+© 2026 CMC NUMBER HUB. All rights reserved.<br>
+Authorized business communications only.
+</footer>
+
+<script>
+function showNotice(){
+document.getElementById('notice').style.display='block';
+}
+</script>
+</body>
+</html>
